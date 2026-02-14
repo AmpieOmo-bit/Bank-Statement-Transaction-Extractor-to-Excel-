@@ -1,0 +1,7 @@
+{
+  "name": "PDF Bank Statement to Spreadsheet Converter",
+  "description": "An application to upload a PDF or image of a bank statement, extract transaction data using AI vision and thinking, and export it as a workable CSV spreadsheet.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
